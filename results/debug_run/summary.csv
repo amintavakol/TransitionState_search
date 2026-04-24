@@ -1,0 +1,4 @@
+reaction_id,status,error
+R001,Failed,"Command '['xtb', 'ts_candidate.xyz', '--opt', 'ts', '--gfn', '2']' returned non-zero exit status 1."
+R002,Failed,"Command '['xtb', 'ts_candidate.xyz', '--opt', 'ts', '--gfn', '2']' returned non-zero exit status 2."
+R003,Failed,[Errno 32] Broken pipe
