@@ -1,0 +1,8 @@
+README.md
+setup.py
+src/rxnkin/__init__.py
+src/rxnkin.egg-info/PKG-INFO
+src/rxnkin.egg-info/SOURCES.txt
+src/rxnkin.egg-info/dependency_links.txt
+src/rxnkin.egg-info/requires.txt
+src/rxnkin.egg-info/top_level.txt

@@ -44,6 +44,7 @@ class IntelligentPairer:
         Finds the (R, P) pair that minimizes RMSD after alignment.
         Assumes atoms are already matched in index space.
         """
+
         best_rmsd = float('inf')
         best_pair = (None, None)
         
@@ -54,6 +55,7 @@ class IntelligentPairer:
             for p_conf in products:
                 # Create a copy of p_conf to align it without modifying original in list
                 p_copy = Chem.Mol(p_conf)
+                
                 rmsd = AllChem.AlignMol(p_copy, r_conf, atomMap=atom_map)
                 
                 if rmsd < best_rmsd:

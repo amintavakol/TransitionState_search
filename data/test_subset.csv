@@ -1,0 +1,3 @@
+reaction_id,reactant_smiles,product_smiles
+R001,[C-]#[NH+],C#N
+R002,C=C.C=C-C=C,C1=CCCCC1

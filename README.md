@@ -8,7 +8,7 @@ The pipeline follows a 7-step automated process:
 
 1.  **Atom Mapping**: Ensures consistent atom indexing between reactant and product.
 2.  **Conformer Ensemble Generation**: Samples conformational space for robust starting geometries.
-3.  **Intelligent Pairing**: Selects the $(R, P)$ pair that minimizes RMSD for NEB.
+3.  **Intelligent Pairing** *(optional)*: Selects the $(R, P)$ pair that minimizes RMSD for NEB. Can be disabled via `--no_pairing`.
 4.  **xTB-NEB Screening**: Fast path optimization using ASE/xTB with electronic temperature broadening.
 5.  **TS Candidate Selection**: Extracts the peak of the NEB path.
 6.  **TS Refinement (Optional)**: Tighter optimization (`--opt ts`) and frequency analysis in xTB.
@@ -60,8 +60,9 @@ python scripts/run_neb_screening.py --input data/my_reactions.csv --output resul
 ```
 
 ### 3. Available Options
-- `--no-refine`: Skip the tight TS refinement step. Use this for faster screening where NEB-level accuracy is sufficient.
-- `--no-irc`: Skip the IRC validation step.
+- `--no_refine`: Skip the tight TS refinement step. The NEB peak is used as the final TS and saved as `final_profile.png`.
+- `--no_irc`: Skip the IRC validation step.
+- `--no_pairing`: Skip intelligent conformer pairing entirely. Generates only 1 conformer per molecule and uses it directly, bypassing the RMSD minimization step.
 
 Example (Fast Screening):
 ```bash
